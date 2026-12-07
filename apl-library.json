@@ -1,0 +1,20 @@
+{
+  "name": "hunter",
+  "package": "hunter",
+  "version": "1.0.0",
+  "title": "مكتبة hunter — مكتبة hunter للغة APL للغة APL",
+  "description": "مكتبة hunter للغة APL. كلمات عربية للغة APL تلف حزمة hunter.",
+  "entry": "hunter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hunter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hunter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hunter"
+}
